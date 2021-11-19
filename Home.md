@@ -1,5 +1,5 @@
 
- What is all the power "כל הכוח"?
+[What is all the power "כל הכוח"?](https://github.com/firasab/MyJobs/wiki/What-is-all-the-power-%22%D7%9B%D7%9C-%D7%94%D7%9B%D7%95%D7%97%22%3F)
  "כל הכוח" is a staffing company that recruits people who are looking for work for the open positions that companies that deal with "כל הכוח" have.
 
 
