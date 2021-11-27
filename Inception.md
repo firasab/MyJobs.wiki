@@ -1,1 +1,0 @@
-![](https://github.com/firasab/MyJobs/wiki/Inception/web.png?raw=true)
