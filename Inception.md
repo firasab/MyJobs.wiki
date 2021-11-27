@@ -1,1 +1,1 @@
-<img src="web.png" alt="WEB">
+![](![](https://github.com/firasab/MyJobs/blob/master/Website_basics.png?raw=true))
