@@ -1,1 +1,1 @@
-![](![](https://github.com/firasab/MyJobs/blob/master/Website_basics.png?raw=true))
+![](https://github.com/firasab/MyJobs/blob/master/Website_basics.png?raw=true))
