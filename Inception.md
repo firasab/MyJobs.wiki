@@ -1,3 +1,3 @@
 # The Basics:
 # 1. The Website:
-<img src="https://i.imgur.com/bhYgg6q.png">
+<img src="https://imgur.com/UtdsEpS.png">
