@@ -1,3 +1,3 @@
 # The Basics:
 # 1. The Website:
-![](https://imgur.com/3886bd6a-17e2-48c1-8169-eac5cbd7d239)
+![]<img src="https://imgur.com/3886bd6a-17e2-48c1-8169-eac5cbd7d239" alt="Italian Trulli">
